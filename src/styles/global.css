@@ -292,3 +292,15 @@ table.reg td.year{font-family:'IBM Plex Mono',monospace;color:var(--amber);text-
 .cal-faq dt{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.02rem;}
 .cal-faq dd{color:var(--text-lo);margin-top:4px;}
 .cal-faq dd a{color:var(--indigo-soft);}
+
+/* ---------- projekty ---------- */
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;padding:28px 0 64px;}
+.proj{background:var(--bg2);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,transform .2s;}
+.proj:hover{border-color:var(--indigo);transform:translateY(-2px);}
+.proj-thumb{display:block;aspect-ratio:16/9;background:var(--bg);}
+.proj-thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+.proj-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1;}
+.proj-body h2{font-size:1.2rem;}
+.proj-body p{color:var(--text-lo);font-size:0.92rem;flex:1;}
+.proj-link{font-family:'IBM Plex Mono',monospace;font-size:0.82rem;color:var(--indigo-soft);text-decoration:none;}
+.proj-link:hover{text-decoration:underline;}

@@ -5,7 +5,7 @@ import CoffeeLink from '../components/CoffeeLink.astro';
 interface Props {
   title?: string;
   description?: string;
-  active?: 'home' | 'certs' | 'blog' | 'konferencje';
+  active?: 'home' | 'certs' | 'projects' | 'blog' | 'konferencje';
   /** Dokładny tytuł <title> (bez dopisku „— Jan Mejor”), np. dla strony głównej. */
   rawTitle?: string;
   type?: 'website' | 'article';
@@ -99,6 +99,7 @@ const LABELS: Record<string, string> = {
   blog: 'Blog',
   certyfikaty: 'Certyfikaty i szkolenia',
   konferencje: 'Konferencje',
+  projekty: 'Projekty',
   'raporty-ai': 'Raporty AI',
   'raporty-gaming': 'Raporty Gaming',
   artykuly: 'Artykuły',
@@ -159,6 +160,7 @@ const cfAnalyticsToken = import.meta.env.PUBLIC_CF_ANALYTICS_TOKEN;
 const nav = [
   { key: 'home', href: '/', label: 'Start' },
   { key: 'certs', href: '/certyfikaty/', label: 'Certyfikaty' },
+  { key: 'projects', href: '/projekty/', label: 'Projekty' },
   { key: 'blog', href: '/blog/', label: 'Blog' },
   { key: 'konferencje', href: '/konferencje/', label: 'Konferencje' },
 ];
