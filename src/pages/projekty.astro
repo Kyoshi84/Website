@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import CoffeeLink from '../components/CoffeeLink.astro';
 ---
 <Base title="Projekty" active="projects" description="Moje projekty: strona Szkarłatnej Gwardii, Zwiedzanie Carroburga, Obrona Miasta, Horror i Arcade 49.">
   <section class="page-hero">
@@ -52,6 +53,7 @@ import Base from '../layouts/Base.astro';
         </div>
       </article>
       </div>
+      <p class="proj-coffee">Podoba Ci się któryś projekt? <a href="https://buymeacoffee.com/unclekyoshi" target="_blank" rel="noopener">Postaw mi kawę</a> <CoffeeLink size="sm" /></p>
     </div>
   </section>
 </Base>

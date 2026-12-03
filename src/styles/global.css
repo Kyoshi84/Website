@@ -304,3 +304,5 @@ table.reg td.year{font-family:'IBM Plex Mono',monospace;color:var(--amber);text-
 .proj-body p{color:var(--text-lo);font-size:0.92rem;flex:1;}
 .proj-link{font-family:'IBM Plex Mono',monospace;font-size:0.82rem;color:var(--indigo-soft);text-decoration:none;}
 .proj-link:hover{text-decoration:underline;}
+.proj-coffee{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--text-lo);padding-bottom:56px;}
+.proj-coffee a:not(.coffee){color:var(--amber);}
