@@ -1,0 +1,186 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import CoffeeLink from '../../components/CoffeeLink.astro';
+import { getPublishedPosts } from '../../lib/posts';
+
+const latest = (await getPublishedPosts()).slice(0, 3);
+---
+<Base
+  lang="en"
+  active="home"
+  alt="/"
+  rawTitle="Jan Mejor — Business Analyst | requirements analysis, processes, AI"
+  description="Jan Mejor — business analyst from Warsaw: requirements analysis, process optimisation, UAT and IT implementations. AI market reports and a conference calendar (in Polish)."
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker">WARSAW · REQUIREMENTS ANALYSIS · PROCESSES · AI</div>
+        <h1>Jan Mejor — business analyst</h1>
+        <p class="tagline">I turn complex business processes into solutions that work.</p>
+        <p class="lede">More than six years of experience in requirements analysis, process optimisation and IT implementations for organisations with high regulatory complexity. I connect the business perspective with technical documentation, run acceptance tests and support digital transformation.</p>
+        <div class="facts">
+          <div><div class="num">6+</div><div class="lbl">YEARS IN BUSINESS ANALYSIS</div></div>
+          <div><div class="num">15+</div><div class="lbl">CERTIFICATES AND TRAINING COURSES</div></div>
+          <div><div class="num">3</div><div class="lbl">WORKING LANGUAGES</div></div>
+        </div>
+        <div class="cta-row">
+          <a class="cta primary" href="mailto:janmejor84@gmail.com">Write to me</a>
+          <a class="cta ghost" href="https://www.linkedin.com/in/jan-dionizy-mejor-0b6a1529/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="cta ghost" href="https://github.com/Kyoshi84" target="_blank" rel="noopener">GitHub</a>
+          <a class="cta ghost" href="/en/certificates/">See certificates</a>
+          <CoffeeLink lang="en" />
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <div class="photo-frame">
+          <img src="/photo.jpg" alt="Jan Mejor, business analyst">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head"><span class="tag">§ 01</span><h2>About me</h2></div>
+      <p>I specialise in business and functional requirements analysis and in process optimisation in environments of high technological and regulatory complexity. Since 2019 I have worked in the IT architecture and analysis team at Totalizator Sportowy (the Polish national lottery operator), where I am responsible for analyses of business-critical systems — from an electronic helpdesk and goal-based management to online casino payments and LVM devices.</p>
+      <p>I prepare requirements documentation, run user acceptance tests (UAT) and review solutions delivered by external vendors, combining the perspective of the business, IT and the end user. I work with implementation teams at every stage: from requirements gathering, through functional documentation and BPMN/UML notation, to testing and post-go-live support. Previously, as a Project Manager and Product Owner at the National Library of Poland, I led large digital projects using PRINCE2 — including a task in the “e-service OMNIS” project with full tender documentation (SIWZ) and the relaunch of Polona.pl, which premiered in 2016 with the Minister of Culture in attendance.</p>
+      <p>I hold PRINCE2, IREB and ITIL certificates and have experience working with international technology partners (Europeana, TEL). I actively take part in the Digital Leaders programme, looking for and introducing new technologies — including safe uses of artificial intelligence in business processes, as confirmed by the AIDEAS Level UP certificate in the Ethical AI Hacker track.</p>
+      <ul class="highlights">
+        <li>Co-author of requirements and test documentation for key Totalizator Sportowy systems, including online payments and casino systems.</li>
+        <li>Led a task in the “e-service OMNIS” project using PRINCE2 — from tender documentation to acceptance of the solution.</li>
+        <li>Co-responsible for the Polona.pl relaunch (2016) — from the UX concept to a premiere attended by the Minister of Culture.</li>
+        <li>Author of professional publications, including <em>Data Flow in Call Center Information Unit</em> (<em>Zagadnienia Informacji Naukowej</em>, 2012).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head"><span class="tag">§ 02</span><h2>Experience</h2></div>
+
+      <div class="record">
+        <div class="record-top"><span class="role">Business and Systems Analyst</span><span class="id mono">2019 — present</span></div>
+        <div class="record-meta">Totalizator Sportowy Sp. z o.o. · Warsaw</div>
+        <ul>
+          <li>Business and functional requirements analysis for an electronic helpdesk, goal-based management, online casino payments and LVM devices.</li>
+          <li>Reviewing functional and system analyses from subcontractors and testing the solutions being implemented.</li>
+          <li>Implementing internal applications built on Power Platform; participation in the Digital Leaders programme.</li>
+        </ul>
+      </div>
+
+      <div class="record">
+        <div class="record-top"><span class="role">Documentation Specialist</span><span class="id mono">2018 — 2019</span></div>
+        <div class="record-meta">Military Communication Works No. 1 S.A. · Zegrze Południowe</div>
+        <ul>
+          <li>Technical documentation of software and hardware; standardisation of naming and of the documentation process.</li>
+          <li>Training and marketing materials tailored to the audience.</li>
+        </ul>
+      </div>
+
+      <div class="record">
+        <div class="record-top"><span class="role">IT Project Manager</span><span class="id mono">2015 — 2018</span></div>
+        <div class="record-meta">National Library of Poland · Warsaw</div>
+        <ul>
+          <li>Project documentation and the Product Owner role for the Merkuriusz, Polona, Biblios 2.0 and Długosz projects.</li>
+          <li>Led a task in the “e-service OMNIS” project using PRINCE2, including tender documentation.</li>
+          <li>Ongoing contact with international partners (Europeana, TEL) and representing the institution at conferences.</li>
+        </ul>
+      </div>
+
+      <div class="record">
+        <div class="record-top"><span class="role">Head of the CBN Polona Development Team</span><span class="id mono">2012 — 2013</span></div>
+        <div class="record-meta">National Library of Poland · Warsaw</div>
+        <ul>
+          <li>Managing the project of the new Polona Digital Library; visual mock-ups and UX solutions for the 2016 launch of the service.</li>
+          <li>Designing business processes and user tests.</li>
+        </ul>
+      </div>
+
+      <div class="record">
+        <div class="record-top"><span class="role">Digital Librarian</span><span class="id mono">2010 — 2012</span></div>
+        <div class="record-meta">National Library of Poland · Warsaw</div>
+        <ul>
+          <li>Editing Polona.pl resources (dLibra); manual testing and test plans for the Academica and EAZPP projects.</li>
+          <li>Requirements for the National Library’s e-learning platform.</li>
+        </ul>
+      </div>
+
+      <div class="record">
+        <div class="record-top"><span class="role">Consultant Antichurn/Desabo</span><span class="id mono">2008 — 2009</span></div>
+        <div class="record-meta">Cyfra+</div>
+        <ul>
+          <li>Handling customer complaints and cancellations; dealing with difficult customers.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head"><span class="tag">§ 03</span><h2>Skills</h2></div>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>Analysis and processes</h3>
+          <div class="tag-row"><span>Business process re-engineering</span><span>Business requirements</span><span>UAT</span><span>BPMN</span><span>UML</span></div>
+        </div>
+        <div class="skill-group">
+          <h3>Tools and methodologies</h3>
+          <div class="tag-row"><span>Confluence</span><span>Sparx EA</span><span>Power Platform</span><span>Power Automate</span><span>PRINCE2</span><span>IREB</span><span>ITIL</span></div>
+        </div>
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="lang-list">
+            <li>Polish <span class="lvl">Native</span></li>
+            <li>English <span class="lvl">Advanced (professional)</span></li>
+            <li>French <span class="lvl">Basic</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>AI and new technologies</h3>
+          <div class="tag-row"><span>AI agent security</span><span>Prompt engineering</span><span>Digital transformation</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pubs">
+    <div class="wrap">
+      <div class="sec-head"><span class="tag">§ 04</span><h2>Publications</h2></div>
+      <ul>
+        <li>Mejor J. D., <em>Przepływ danych w placówce informacyjnej call center</em> [Data Flow in Call Center Information Unit], <em>Zagadnienia Informacji Naukowej – Studia Informacyjne</em> 2012, no. 2 (100), pp. 100–119. <a href="https://www.ceeol.com/search/article-detail?id=883552" target="_blank" rel="noopener">Abstract (CEEOL)</a></li>
+        <li>Mejor J. D., <em>Literatura na wolności</em> [Literature at Large], <em>Przekrój</em>, 9 January 2012.</li>
+        <li>Mejor J. D., <em>Digitalizacja: garść refleksji</em> [Digitisation: a few reflections], <em>Z Badań nad Książką i Księgozbiorami Historycznymi</em> 2012, vol. 6, pp. 265–266. <a href="https://katalog.nukat.edu.pl/cgi-bin/koha/opac-search.pl?q=an:15679082" target="_blank" rel="noopener">NUKAT</a></li>
+      </ul>
+    </div>
+  </section>
+
+
+  {latest.length > 0 && (
+    <section id="blog">
+      <div class="wrap">
+        <div class="sec-head"><span class="tag">§ 05</span><h2>Latest on the blog (in Polish)</h2></div>
+        <div class="latest"><PostList posts={latest} /></div>
+        <a class="more-link" href="/blog/">All posts and reports →</a>
+      </div>
+    </section>
+  )}
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="sec-head"><span class="tag">§ 06</span></div>
+      <h2>Let’s talk about your process.</h2>
+      <p>I’m happy to talk about requirements analysis, process optimisation or an implementation you are working on.</p>
+      <div class="contact-grid">
+        <a class="cta ghost" href="https://www.linkedin.com/in/jan-dionizy-mejor-0b6a1529/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="cta ghost" href="https://github.com/Kyoshi84" target="_blank" rel="noopener">GitHub</a>
+        <CoffeeLink lang="en" />
+      </div>
+      <div class="foot-bottom">
+        <span>Jan Dionizy Mejor — Business Analyst · Warsaw</span>
+        <span>University of Warsaw, MA in information science and library studies</span>
+      </div>
+    </div>
+  </footer>
+</Base>

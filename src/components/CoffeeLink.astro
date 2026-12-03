@@ -1,14 +1,15 @@
 ---
-interface Props { size?: 'md' | 'sm' }
-const { size = 'md' } = Astro.props;
+interface Props { size?: 'md' | 'sm'; lang?: 'pl' | 'en' }
+const { size = 'md', lang = 'pl' } = Astro.props;
+const label = lang === 'en' ? 'Buy me a coffee' : 'Postaw mi kawę';
 ---
 <a
   class:list={['coffee', size]}
   href="https://buymeacoffee.com/unclekyoshi"
   target="_blank"
   rel="noopener"
-  title="Postaw mi kawę (Buy Me a Coffee)"
-  aria-label="Postaw mi kawę na Buy Me a Coffee"
+  title={`${label} (Buy Me a Coffee)`}
+  aria-label={`${label} — Buy Me a Coffee`}
 >
   <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
     <path d="M7 3.5c0 .8.6 1.2.6 2s-.6 1.2-.6 2" />

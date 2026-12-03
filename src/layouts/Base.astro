@@ -21,6 +21,10 @@ interface Props {
   jsonLd?: Record<string, unknown>[];
   /** Etykieta ostatniego elementu okruszków, gdy nie wynika ze ścieżki. */
   crumbLabel?: string;
+  /** Język strony (domyślnie polski). */
+  lang?: 'pl' | 'en';
+  /** Ścieżka tej samej strony w drugim języku (włącza hreflang, przełącznik i automatyczny wybór języka). */
+  alt?: string;
 }
 
 const SITE_NAME = 'Jan Mejor';
@@ -44,17 +48,24 @@ const {
   noindex = false,
   jsonLd = [],
   crumbLabel,
+  lang = 'pl',
+  alt,
 } = Astro.props;
+const en = lang === 'en';
+const homePath = en ? '/en/' : '/';
+const altUrl = alt ? new URL(alt, Astro.site).href : undefined;
+const plUrl = alt ? (en ? altUrl : new URL(Astro.url.pathname, Astro.site).href) : undefined;
+const enUrl = alt ? (en ? new URL(Astro.url.pathname, Astro.site).href : altUrl) : undefined;
 
 // Tytuł zakładki: dopisek tylko, jeśli całość mieści się w ok. 65 znakach (dłuższe Google i tak ucina).
 const fullTitle =
-  rawTitle ?? (title ? (title.length + SUFFIX.length <= 65 ? `${title}${SUFFIX}` : title) : 'Jan Mejor — analityk biznesowy');
+  rawTitle ?? (title ? (title.length + SUFFIX.length <= 65 ? `${title}${SUFFIX}` : title) : en ? 'Jan Mejor — Business Analyst' : 'Jan Mejor — analityk biznesowy');
 
 const origin = new URL('/', Astro.site).href; // z ukośnikiem na końcu
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const imageUrl = new URL(image, Astro.site).href;
 const usesDefaultImage = image === '/og-image.jpg';
-const imageAltText = imageAlt ?? (usesDefaultImage ? 'Jan Mejor — analityk biznesowy' : fullTitle);
+const imageAltText = imageAlt ?? (usesDefaultImage ? (en ? 'Jan Mejor — Business Analyst' : 'Jan Mejor — analityk biznesowy') : fullTitle);
 
 // ---- Dane strukturalne (JSON-LD) ----
 const personId = `${origin}#jan-mejor`;
@@ -67,21 +78,15 @@ const person = {
   alternateName: 'Jan Dionizy Mejor',
   url: origin,
   image: new URL('/photo.jpg', Astro.site).href,
-  jobTitle: 'Analityk biznesowy',
-  description: 'Analityk biznesowy z Warszawy: analiza wymagań, optymalizacja procesów, testy akceptacyjne i wdrożenia IT.',
+  jobTitle: en ? 'Business Analyst' : 'Analityk biznesowy',
+  description: en
+    ? 'Business analyst from Warsaw: requirements analysis, process optimisation, user acceptance testing and IT implementations.'
+    : 'Analityk biznesowy z Warszawy: analiza wymagań, optymalizacja procesów, testy akceptacyjne i wdrożenia IT.',
   sameAs: [LINKEDIN, GITHUB],
-  alumniOf: { '@type': 'CollegeOrUniversity', name: 'Uniwersytet Warszawski' },
-  knowsAbout: [
-    'Analiza biznesowa',
-    'Analiza wymagań',
-    'Optymalizacja procesów',
-    'Testy akceptacyjne UAT',
-    'BPMN',
-    'UML',
-    'Power Platform',
-    'PRINCE2',
-    'Sztuczna inteligencja',
-  ],
+  alumniOf: { '@type': 'CollegeOrUniversity', name: en ? 'University of Warsaw' : 'Uniwersytet Warszawski' },
+  knowsAbout: en
+    ? ['Business analysis', 'Requirements analysis', 'Process optimisation', 'User acceptance testing (UAT)', 'BPMN', 'UML', 'Power Platform', 'PRINCE2', 'Artificial intelligence']
+    : ['Analiza biznesowa', 'Analiza wymagań', 'Optymalizacja procesów', 'Testy akceptacyjne UAT', 'BPMN', 'UML', 'Power Platform', 'PRINCE2', 'Sztuczna inteligencja'],
   knowsLanguage: ['pl', 'en', 'fr'],
 };
 
@@ -90,11 +95,15 @@ const website = {
   '@id': websiteId,
   url: origin,
   name: SITE_NAME,
-  inLanguage: 'pl-PL',
+  inLanguage: ['pl-PL', 'en'],
   publisher: { '@id': personId },
 };
 
 // Okruszki wyprowadzone ze ścieżki adresu.
+const LABELS_EN: Record<string, string> = {
+  certificates: 'Certificates and training',
+  projects: 'Projects',
+};
 const LABELS: Record<string, string> = {
   blog: 'Blog',
   certyfikaty: 'Certyfikaty i szkolenia',
@@ -108,16 +117,18 @@ const LABELS: Record<string, string> = {
   polska: 'W Polsce',
   '2027': '2027',
 };
-const segments = Astro.url.pathname.split('/').filter(Boolean);
+const allSegments = Astro.url.pathname.split('/').filter(Boolean);
+const segments = en ? allSegments.slice(1) : allSegments; // dla /en/... pomijamy prefiks języka
+const prefix = en ? '/en' : '';
 const crumbs = segments.map((seg, i) => ({
-  name: LABELS[seg] ?? (i === segments.length - 1 ? (crumbLabel ?? title ?? seg) : seg),
-  href: `/${segments.slice(0, i + 1).join('/')}/`,
+  name: (en ? LABELS_EN[seg] : LABELS[seg]) ?? (i === segments.length - 1 ? (crumbLabel ?? title ?? seg) : seg),
+  href: `${prefix}/${segments.slice(0, i + 1).join('/')}/`,
 }));
 const breadcrumbList =
   crumbs.length > 0
     ? {
         '@type': 'BreadcrumbList',
-        itemListElement: [{ name: 'Start', href: '/' }, ...crumbs].map((c, i) => ({
+        itemListElement: [{ name: en ? 'Home' : 'Start', href: homePath }, ...crumbs].map((c, i) => ({
           '@type': 'ListItem',
           position: i + 1,
           name: c.name,
@@ -157,16 +168,30 @@ const gscVerification = import.meta.env.PUBLIC_GSC_VERIFICATION;
 const bingVerification = import.meta.env.PUBLIC_BING_VERIFICATION;
 const cfAnalyticsToken = import.meta.env.PUBLIC_CF_ANALYTICS_TOKEN;
 
-const nav = [
-  { key: 'home', href: '/', label: 'Start' },
-  { key: 'certs', href: '/certyfikaty/', label: 'Certyfikaty' },
-  { key: 'projects', href: '/projekty/', label: 'Projekty' },
-  { key: 'blog', href: '/blog/', label: 'Blog' },
-  { key: 'konferencje', href: '/konferencje/', label: 'Konferencje' },
-];
+const redirectScript = alt
+  ? `(function(){try{var s=localStorage.getItem('lang');if(s)return;if(/bot|crawl|spider|slurp|facebookexternalhit|preview/i.test(navigator.userAgent))return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||'pl';if(l.toLowerCase().indexOf('pl')!==0)location.replace(${JSON.stringify(alt)});}catch(e){}})();`
+  : '';
+const nav = en
+  ? [
+      { key: 'home', href: '/en/', label: 'Home' },
+      { key: 'certs', href: '/en/certificates/', label: 'Certificates' },
+      { key: 'projects', href: '/en/projects/', label: 'Projects' },
+      { key: 'blog', href: '/blog/', label: 'Blog (PL)' },
+      { key: 'konferencje', href: '/konferencje/', label: 'Conferences (PL)' },
+    ]
+  : [
+      { key: 'home', href: '/', label: 'Start' },
+      { key: 'certs', href: '/certyfikaty/', label: 'Certyfikaty' },
+      { key: 'projects', href: '/projekty/', label: 'Projekty' },
+      { key: 'blog', href: '/blog/', label: 'Blog' },
+      { key: 'konferencje', href: '/konferencje/', label: 'Konferencje' },
+    ];
+// Przełącznik języka: do odpowiednika strony albo do strony głównej drugiego języka.
+const switchPl = en ? (alt ?? '/') : Astro.url.pathname;
+const switchEn = en ? Astro.url.pathname : (alt ?? '/en/');
 ---
 <!DOCTYPE html>
-<html lang="pl">
+<html lang={lang}>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -174,14 +199,19 @@ const nav = [
   <meta name="description" content={description}>
   <meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large'}>
   <link rel="canonical" href={canonical}>
+  {alt && <link rel="alternate" hreflang="pl" href={plUrl}>}
+  {alt && <link rel="alternate" hreflang="en" href={enUrl}>}
+  {alt && <link rel="alternate" hreflang="x-default" href={plUrl}>}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="sitemap" type="application/xml" href="/sitemap-index.xml">
   <link rel="alternate" type="application/rss+xml" title="Jan Mejor — Blog" href="/rss.xml">
+  {alt && !en && <script is:inline set:html={redirectScript}></script>}
   {gscVerification && <meta name="google-site-verification" content={gscVerification}>}
   {bingVerification && <meta name="msvalidate.01" content={bingVerification}>}
 
   <meta property="og:type" content={type}>
-  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale" content={en ? 'en_US' : 'pl_PL'}>
+  {alt && <meta property="og:locale:alternate" content={en ? 'pl_PL' : 'en_US'}>}
   <meta property="og:site_name" content={SITE_NAME}>
   <meta property="og:title" content={fullTitle}>
   <meta property="og:description" content={description}>
@@ -205,12 +235,16 @@ const nav = [
 <body>
   <header class="nav">
     <div class="wrap nav-row">
-      <a href="/" class="wordmark" style="text-decoration:none">Jan Mejor <span>· Analityk Biznesowy</span></a>
-      <nav class="tabs" aria-label="Sekcje strony">
+      <a href={homePath} class="wordmark" style="text-decoration:none">Jan Mejor <span>{en ? '· Business Analyst' : '· Analityk Biznesowy'}</span></a>
+      <nav class="tabs" aria-label={en ? 'Site sections' : 'Sekcje strony'}>
         {nav.map((item) => (
           <a class="tab-btn" href={item.href} aria-current={active === item.key ? 'page' : undefined}>{item.label}</a>
         ))}
       </nav>
+      <div class="lang-switch" aria-label={en ? 'Language' : 'Język'}>
+        <a href={switchPl} hreflang="pl" lang="pl" data-lang="pl" aria-current={!en ? 'true' : undefined}>PL</a>
+        <a href={switchEn} hreflang="en" lang="en" data-lang="en" aria-current={en ? 'true' : undefined}>EN</a>
+      </div>
     </div>
   </header>
 
@@ -221,10 +255,11 @@ const nav = [
   <div class="site-foot">
     <div class="wrap">
       <span>© {new Date().getFullYear()} Jan Dionizy Mejor</span>
-      <span><a href="/rss.xml">RSS</a> · <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a> · <a href={GITHUB} target="_blank" rel="noopener">GitHub</a> <CoffeeLink size="sm" /></span>
+      <span><a href="/rss.xml">RSS</a> · <a href={LINKEDIN} target="_blank" rel="noopener">LinkedIn</a> · <a href={GITHUB} target="_blank" rel="noopener">GitHub</a> <CoffeeLink size="sm" lang={lang} /></span>
     </div>
   </div>
 
   {cfAnalyticsToken && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: cfAnalyticsToken })}></script>}
+  <script is:inline>document.querySelectorAll('.lang-switch a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('lang',a.dataset.lang)}catch(e){}})})</script>
 </body>
 </html>

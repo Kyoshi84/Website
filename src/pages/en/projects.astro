@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import CoffeeLink from '../../components/CoffeeLink.astro';
+---
+<Base lang="en" alt="/projekty/" title="Projects" active="projects" description="My projects: the Scarlet Guard website, a tour of Carroburg, City Defence, Horror and Arcade 49.">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Projects</h1>
+      <p>Websites and games I build outside my day job. Each project opens in a new tab. The projects themselves are in Polish.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="proj-grid">
+      <article class="proj">
+        <a class="proj-thumb" href="https://szkarlatnagwardia.pl/" target="_blank" rel="noopener"><img src="/projekty/szkarlatna-gwardia.svg" alt="Project thumbnail: Scarlet Guard" width="800" height="450" loading="lazy"></a>
+        <div class="proj-body">
+          <h2>Scarlet Guard</h2>
+          <p>Website of a Warsaw Warhammer Fantasy LARP group: history, characters, events, photo gallery, recruit information and guide articles.</p>
+          <a class="proj-link" href="https://szkarlatnagwardia.pl/" target="_blank" rel="noopener">szkarlatnagwardia.pl →</a>
+        </div>
+      </article>
+      <article class="proj">
+        <a class="proj-thumb" href="https://szkarlatnagwardia.pl/miasto/" target="_blank" rel="noopener"><img src="/projekty/carroburg.svg" alt="Project thumbnail: Tour of Carroburg" width="800" height="450" loading="lazy"></a>
+        <div class="proj-body">
+          <h2>Tour of Carroburg</h2>
+          <p>An interactive tour of Carroburg, a city from the Warhammer world: places, characters and the atmosphere of the Scarlet Guard’s home town.</p>
+          <a class="proj-link" href="https://szkarlatnagwardia.pl/miasto/" target="_blank" rel="noopener">szkarlatnagwardia.pl/miasto →</a>
+        </div>
+      </article>
+      <article class="proj">
+        <a class="proj-thumb" href="https://szkarlatnagwardia.pl/gra/" target="_blank" rel="noopener"><img src="/projekty/obrona-miasta.svg" alt="Project thumbnail: City Defence" width="800" height="450" loading="lazy"></a>
+        <div class="proj-body">
+          <h2>City Defence</h2>
+          <p>A browser game set in the Scarlet Guard universe: you defend Carroburg against attacking enemies.</p>
+          <a class="proj-link" href="https://szkarlatnagwardia.pl/gra/" target="_blank" rel="noopener">szkarlatnagwardia.pl/gra →</a>
+        </div>
+      </article>
+      <article class="proj">
+        <a class="proj-thumb" href="https://szkarlatnagwardia.pl/horror/" target="_blank" rel="noopener"><img src="/projekty/horror.svg" alt="Project thumbnail: Horror" width="800" height="450" loading="lazy"></a>
+        <div class="proj-body">
+          <h2>Horror</h2>
+          <p>A dark horror project set in the Warhammer world, developed alongside the Guard’s website.</p>
+          <a class="proj-link" href="https://szkarlatnagwardia.pl/horror/" target="_blank" rel="noopener">szkarlatnagwardia.pl/horror →</a>
+        </div>
+      </article>
+      <article class="proj">
+        <a class="proj-thumb" href="https://losuj6.pages.dev/" target="_blank" rel="noopener"><img src="/projekty/arcade49.svg" alt="Project thumbnail: Arcade 49 (Losuj6)" width="800" height="450" loading="lazy"></a>
+        <div class="proj-body">
+          <h2>Arcade 49 (Losuj6)</h2>
+          <p>An arcade-style lottery game drawing six numbers out of 49, with animated ball draws and a colourful slot-machine look.</p>
+          <a class="proj-link" href="https://losuj6.pages.dev/" target="_blank" rel="noopener">losuj6.pages.dev →</a>
+        </div>
+      </article>
+      </div>
+      <p class="proj-coffee">Like one of the projects? <a href="https://buymeacoffee.com/unclekyoshi" target="_blank" rel="noopener">Buy me a coffee</a> <CoffeeLink size="sm" lang="en" /></p>
+    </div>
+  </section>
+</Base>
