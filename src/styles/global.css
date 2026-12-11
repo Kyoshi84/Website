@@ -315,3 +315,8 @@ table.reg td.year{font-family:'IBM Plex Mono',monospace;color:var(--amber);text-
 .post-hero{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:8px 0 28px;}
 .prose img{display:block;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:24px auto 8px;}
 .prose img + em{display:block;text-align:center;color:var(--text-lo);font-size:0.88rem;}
+.share-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:20px;}
+.share-label{font-family:'IBM Plex Mono',monospace;font-size:0.75rem;color:var(--text-lo);margin-right:4px;}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text-lo);cursor:pointer;transition:color .2s,border-color .2s,background .2s;text-decoration:none;}
+.share-btn:hover,.share-btn:focus-visible{color:var(--indigo-soft);border-color:var(--indigo-soft);}
+.share-note{font-size:0.8rem;color:var(--text-lo);}

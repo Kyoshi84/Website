@@ -1,5 +1,6 @@
 ---
 import { render } from 'astro:content';
+import ShareBar from '../../components/ShareBar.astro';
 import Base from '../../layouts/Base.astro';
 import { CATEGORY_LABEL, formatDate, getPublishedPosts, type Post } from '../../lib/posts';
 
@@ -32,6 +33,7 @@ const { Content } = await render(post);
         </div>
         <h1>{post.data.title}</h1>
         <p class="lede">{post.data.description}</p>
+        <ShareBar url={new URL(Astro.url.pathname, Astro.site).href} title={post.data.title} />
       </div>
     </header>
     <div class="wrap">
