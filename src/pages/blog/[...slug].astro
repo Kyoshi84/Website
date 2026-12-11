@@ -19,6 +19,8 @@ const { Content } = await render(post);
   publishedTime={post.data.date}
   tags={post.data.tags}
   section={CATEGORY_LABEL[post.data.category]}
+  image={post.data.image}
+  imageAlt={post.data.imageAlt || undefined}
 >
   <article>
     <header class="post-head">
@@ -33,6 +35,7 @@ const { Content } = await render(post);
       </div>
     </header>
     <div class="wrap">
+      {post.data.image && <img class="post-hero" src={post.data.image} alt={post.data.imageAlt} width="1843" height="880" />}
       <div class="prose">
         <Content />
       </div>

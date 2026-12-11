@@ -14,6 +14,9 @@ const blog = defineCollection({
     draft: z.boolean().default(false),
     // Gotowy skrót do wklejenia na LinkedIn (nie jest wyświetlany na stronie)
     linkedin: z.string().optional(),
+    // Opcjonalny obraz nagłówkowy (ścieżka w public/) i jego opis
+    image: z.string().optional(),
+    imageAlt: z.string().default(''),
   }),
 });
 
