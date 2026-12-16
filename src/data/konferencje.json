@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-11-24",
+ "aktualizacja": "2026-12-16",
  "wydarzenia": [
   {
    "nazwa": "Big Data Europe",
@@ -881,6 +881,27 @@
    "zrodlo": "https://sigma.world/",
    "uwaga": "",
    "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "Warsaw AI Summit 2027",
+   "od": "2027-04-06",
+   "do": "2027-04-06",
+   "miasto": "Warszawa",
+   "kraj": "Polska",
+   "region": "Europa",
+   "obiekt": "EXPO XXI",
+   "organizator": "",
+   "url": "https://warsawaisummit.com/pl/",
+   "tagi": [
+    "AI biznes",
+    "Startupy"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://warsawaisummit.com/pl/",
+   "uwaga": "Enterprise AI: wdrożenia, warsztaty dla inżynierów, robotyka, startupy, AI w obronności. Sesje po polsku i angielsku. Bilet Super Early Bird 1300 zł netto do 18.12. Zgłoszenia prelegentów: formularz na stronie (bez podanego terminu).",
+   "branza": "ai-tech",
    "cfp": "",
    "cfpUrl": ""
   },
