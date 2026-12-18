@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-16",
+ "aktualizacja": "2026-12-18",
  "wydarzenia": [
   {
    "nazwa": "Big Data Europe",
@@ -480,7 +480,7 @@
    "region": "Afryka",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.bigafricasummit.com/big-africa-summit",
    "tagi": [
     "iGaming",
     "Zakłady"
@@ -615,6 +615,47 @@
    "cfpUrl": ""
   },
   {
+   "nazwa": "Prediction Markets Summit Asia",
+   "od": "2027-02-24",
+   "do": "2027-02-26",
+   "miasto": "Kolombo",
+   "kraj": "Sri Lanka",
+   "region": "Azja",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.eventus-international.com/pm-series",
+   "tagi": [
+    "Zakłady"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "Pierwsza edycja.",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "SPiCE+ South Asia 2027",
+   "od": "2027-02-24",
+   "do": "2027-02-26",
+   "miasto": "Kolombo",
+   "kraj": "Sri Lanka",
+   "region": "Azja",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.spiceseries.com/spice-south-asia",
+   "tagi": [
+    "iGaming",
+    "Zakłady"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
    "nazwa": "SBC Summit Rio 2027",
    "od": "2027-03-02",
    "do": "2027-03-04",
@@ -623,7 +664,7 @@
    "region": "Ameryka Płd.",
    "obiekt": "Riocentro",
    "organizator": "SBC",
-   "url": "https://sbcevents.com/",
+   "url": "https://sbcevents.com/sbc-summit-rio/",
    "tagi": [
     "Zakłady",
     "iGaming"
@@ -697,47 +738,6 @@
    "cfpUrl": ""
   },
   {
-   "nazwa": "Prediction Markets Summit Asia",
-   "od": "2027-03-09",
-   "do": "2027-03-11",
-   "miasto": "Kolombo",
-   "kraj": "Sri Lanka",
-   "region": "Azja",
-   "obiekt": "",
-   "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
-   "tagi": [
-    "Zakłady"
-   ],
-   "status": "organizator",
-   "zrodlo": "https://www.eventus-international.com/",
-   "uwaga": "Pierwsza edycja.",
-   "branza": "gaming",
-   "cfp": "",
-   "cfpUrl": ""
-  },
-  {
-   "nazwa": "SPiCE+ South Asia 2027",
-   "od": "2027-03-09",
-   "do": "2027-03-11",
-   "miasto": "Kolombo",
-   "kraj": "Sri Lanka",
-   "region": "Azja",
-   "obiekt": "",
-   "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
-   "tagi": [
-    "iGaming",
-    "Zakłady"
-   ],
-   "status": "organizator",
-   "zrodlo": "https://www.eventus-international.com/",
-   "uwaga": "",
-   "branza": "gaming",
-   "cfp": "",
-   "cfpUrl": ""
-  },
-  {
    "nazwa": "AIBC Eurasia 2027",
    "od": "2027-03-15",
    "do": "2027-03-17",
@@ -776,6 +776,27 @@
    "zrodlo": "https://uvik.net/blog/ai-conferences/",
    "uwaga": "FAQ GTC podaje 14–18 marca.",
    "branza": "ai-tech",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "iGaming Germany 2027",
+   "od": "2027-03-15",
+   "do": "2027-03-16",
+   "miasto": "Monachium",
+   "kraj": "Niemcy",
+   "region": "Europa",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.eventus-international.com/igg",
+   "tagi": [
+    "iGaming",
+    "Regulacje"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "",
+   "branza": "gaming",
    "cfp": "",
    "cfpUrl": ""
   },
@@ -838,6 +859,27 @@
    "zrodlo": "https://confs.tech/",
    "uwaga": "",
    "branza": "ai-tech",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "Gaming Retail Forum 2027",
+   "od": "2027-03-18",
+   "do": "2027-03-19",
+   "miasto": "Düsseldorf",
+   "kraj": "Niemcy",
+   "region": "Europa",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.eventus-international.com/gaming-retail",
+   "tagi": [
+    "Loterie",
+    "Zakłady"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "",
+   "branza": "gaming",
    "cfp": "",
    "cfpUrl": ""
   },
@@ -914,7 +956,7 @@
    "region": "Europa",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.eventus-international.com/igtc",
    "tagi": [
     "iGaming"
    ],
@@ -1036,7 +1078,7 @@
    "region": "Europa",
    "obiekt": "RAI Amsterdam",
    "organizator": "SBC",
-   "url": "https://sbcevents.com/",
+   "url": "https://sbcevents.com/sbc-summit-europe/",
    "tagi": [
     "Zakłady",
     "iGaming"
@@ -1077,7 +1119,7 @@
    "region": "Afryka",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.bigafricasummit.com/big-east-africa",
    "tagi": [
     "iGaming",
     "Zakłady"
@@ -1240,7 +1282,7 @@
    "region": "Ameryka Płn.",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.eventus-international.com/pm-series",
    "tagi": [
     "Zakłady"
    ],
@@ -1313,48 +1355,6 @@
    "cfpUrl": ""
   },
   {
-   "nazwa": "iGaming Germany 2027",
-   "od": "2027-05-13",
-   "do": "2027-05-14",
-   "miasto": "Monachium",
-   "kraj": "Niemcy",
-   "region": "Europa",
-   "obiekt": "",
-   "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
-   "tagi": [
-    "iGaming",
-    "Regulacje"
-   ],
-   "status": "organizator",
-   "zrodlo": "https://www.eventus-international.com/",
-   "uwaga": "",
-   "branza": "gaming",
-   "cfp": "",
-   "cfpUrl": ""
-  },
-  {
-   "nazwa": "Gaming Retail Forum 2027",
-   "od": "2027-05-18",
-   "do": "2027-05-19",
-   "miasto": "Düsseldorf",
-   "kraj": "Niemcy",
-   "region": "Europa",
-   "obiekt": "",
-   "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
-   "tagi": [
-    "Loterie",
-    "Zakłady"
-   ],
-   "status": "organizator",
-   "zrodlo": "https://www.eventus-international.com/",
-   "uwaga": "",
-   "branza": "gaming",
-   "cfp": "",
-   "cfpUrl": ""
-  },
-  {
    "nazwa": "ICRA 2027",
    "od": "2027-05-24",
    "do": "2027-05-28",
@@ -1371,6 +1371,26 @@
    "zrodlo": "https://github.com/ccfddl/ccf-deadlines/tree/main/conference/AI",
    "uwaga": "",
    "branza": "ai-tech",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "SPiCE East Asia 2027",
+   "od": "2027-05-25",
+   "do": "2027-05-26",
+   "miasto": "Ho Chi Minh",
+   "kraj": "Wietnam",
+   "region": "Azja",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.spiceseries.com/sea",
+   "tagi": [
+    "iGaming"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "",
+   "branza": "gaming",
    "cfp": "",
    "cfpUrl": ""
   },
@@ -1507,7 +1527,7 @@
    "region": "Europa",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.eventus-international.com/cyprus-gaming-show",
    "tagi": [
     "iGaming"
    ],
@@ -1539,7 +1559,7 @@
    "cfpUrl": "https://www.acceleratetomorrow.com/become-a-speaker#speakersform"
   },
   {
-   "nazwa": "SBC Summit Canada 2027",
+   "nazwa": "SBC Summit North America 2027",
    "od": "2027-06-15",
    "do": "2027-06-17",
    "miasto": "Toronto",
@@ -1547,7 +1567,7 @@
    "region": "Ameryka Płn.",
    "obiekt": "Metro Toronto Convention Centre",
    "organizator": "SBC",
-   "url": "https://sbcevents.com/",
+   "url": "https://sbcevents.com/sbc-summit-north-america/",
    "tagi": [
     "Zakłady",
     "iGaming"
@@ -1629,7 +1649,7 @@
    "region": "Europa",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.eventus-international.com/london-regtech",
    "tagi": [
     "Regulacje"
    ],
@@ -1771,7 +1791,7 @@
    "region": "Azja",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.spiceseries.com/ssea",
    "tagi": [
     "iGaming",
     "Zakłady"
@@ -1832,7 +1852,7 @@
    "region": "Afryka",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.bigafricasummit.com/big-central-africa-summit",
    "tagi": [
     "iGaming",
     "Zakłady"
@@ -1874,13 +1894,33 @@
    "region": "Azja",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.spiceseries.com/sa",
    "tagi": [
     "Zakłady"
    ],
    "status": "organizator",
    "zrodlo": "https://www.eventus-international.com/",
    "uwaga": "Pierwsza edycja.",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "Affiliate Leaders Summit 2027",
+   "od": "2027-09-21",
+   "do": "2027-09-23",
+   "miasto": "Lizbona",
+   "kraj": "Portugalia",
+   "region": "Europa",
+   "obiekt": "Feira Internacional de Lisboa & MEO Arena",
+   "organizator": "SBC",
+   "url": "https://sbcevents.com/affiliate-leaders-summit/",
+   "tagi": [
+    "Afiliacja"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://sbcevents.com/",
+   "uwaga": "",
    "branza": "gaming",
    "cfp": "",
    "cfpUrl": ""
@@ -1894,7 +1934,7 @@
    "region": "Europa",
    "obiekt": "Feira Internacional de Lisboa & MEO Arena",
    "organizator": "SBC",
-   "url": "https://sbcevents.com/",
+   "url": "https://sbcevents.com/sbc-summit/",
    "tagi": [
     "Zakłady",
     "iGaming",
@@ -1903,6 +1943,28 @@
    "status": "organizator",
    "zrodlo": "https://sbcevents.com/",
    "uwaga": "Casino City podaje 27–30 września, organizator 21–23 września.",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "SBC Awards 2027",
+   "od": "2027-09-23",
+   "do": "2027-09-24",
+   "miasto": "Lizbona",
+   "kraj": "Portugalia",
+   "region": "Europa",
+   "obiekt": "MEO Arena",
+   "organizator": "SBC",
+   "url": "https://sbcevents.com/sbc-awards/",
+   "tagi": [
+    "Nagrody",
+    "Zakłady",
+    "iGaming"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://sbcevents.com/",
+   "uwaga": "",
    "branza": "gaming",
    "cfp": "",
    "cfpUrl": ""
@@ -1976,7 +2038,7 @@
    "region": "Afryka",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.bigafricasummit.com/big-wast-africa",
    "tagi": [
     "iGaming",
     "Zakłady"
@@ -2030,6 +2092,26 @@
    "cfpUrl": ""
   },
   {
+   "nazwa": "SPARK 2027",
+   "od": "2027-10-14",
+   "do": "2027-10-15",
+   "miasto": "Sofia",
+   "kraj": "Bułgaria",
+   "region": "Europa",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.eventus-international.com/spark",
+   "tagi": [
+    "iGaming"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
    "nazwa": "Scandinavian & Nordic Gaming Show 2027",
    "od": "2027-10-21",
    "do": "2027-10-22",
@@ -2038,7 +2120,7 @@
    "region": "Europa",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.eventus-international.com/sngs",
    "tagi": [
     "iGaming",
     "Regulacje"
@@ -2051,7 +2133,7 @@
    "cfpUrl": ""
   },
   {
-   "nazwa": "SBC Summit Americas 2027",
+   "nazwa": "SBC Summit Latinoamérica 2027",
    "od": "2027-10-26",
    "do": "2027-10-28",
    "miasto": "Floryda",
@@ -2059,7 +2141,7 @@
    "region": "Ameryka Płn.",
    "obiekt": "Hard Rock Hotel",
    "organizator": "SBC",
-   "url": "https://sbcevents.com/",
+   "url": "https://sbcevents.com/sbc-summit-latinoamerica/",
    "tagi": [
     "Zakłady",
     "iGaming"
@@ -2080,7 +2162,7 @@
    "region": "Europa",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.eventus-international.com/pm-series",
    "tagi": [
     "Zakłady"
    ],
@@ -2100,7 +2182,7 @@
    "region": "Azja",
    "obiekt": "",
    "organizator": "Eventus International",
-   "url": "https://www.eventus-international.com/",
+   "url": "https://www.spiceseries.com/sca",
    "tagi": [
     "iGaming",
     "Zakłady"
@@ -2108,6 +2190,87 @@
    "status": "organizator",
    "zrodlo": "https://www.eventus-international.com/",
    "uwaga": "",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "AI in iGaming Summit 2027",
+   "od": "2027-12-01",
+   "do": "2027-12-02",
+   "miasto": "Wiedeń",
+   "kraj": "Austria",
+   "region": "Europa",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.eventus-international.com/ai-in-igaming",
+   "tagi": [
+    "iGaming",
+    "AI biznes"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "Lottery CX Summit 2027",
+   "od": "2027-12-01",
+   "do": "2027-12-02",
+   "miasto": "Wiedeń",
+   "kraj": "Austria",
+   "region": "Europa",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.eventus-international.com/lottery-cx",
+   "tagi": [
+    "Loterie"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "iGaming DACH Summit 2027",
+   "od": "2027-12-01",
+   "do": "2027-12-02",
+   "miasto": "Wiedeń",
+   "kraj": "Austria",
+   "region": "Europa",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.eventus-international.com/igaming-dach",
+   "tagi": [
+    "iGaming"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "",
+   "branza": "gaming",
+   "cfp": "",
+   "cfpUrl": ""
+  },
+  {
+   "nazwa": "CRYPTiCE 2027",
+   "od": "2027-12-07",
+   "do": "2027-12-08",
+   "miasto": "Tallinn",
+   "kraj": "Estonia",
+   "region": "Europa",
+   "obiekt": "",
+   "organizator": "Eventus International",
+   "url": "https://www.eventus-international.com/",
+   "tagi": [
+    "iGaming"
+   ],
+   "status": "organizator",
+   "zrodlo": "https://www.eventus-international.com/",
+   "uwaga": "Strona organizatora nie podaje adresu wydarzenia, tylko kontakt e-mail.",
    "branza": "gaming",
    "cfp": "",
    "cfpUrl": ""
