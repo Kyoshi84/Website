@@ -320,3 +320,4 @@ table.reg td.year{font-family:'IBM Plex Mono',monospace;color:var(--amber);text-
 .share-btn{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text-lo);cursor:pointer;transition:color .2s,border-color .2s,background .2s;text-decoration:none;}
 .share-btn:hover,.share-btn:focus-visible{color:var(--indigo-soft);border-color:var(--indigo-soft);}
 .share-note{font-size:0.8rem;color:var(--text-lo);}
+.proj-body .proj-link{display:inline-block;margin:4px 16px 0 0;}
