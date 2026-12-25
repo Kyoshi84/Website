@@ -16,6 +16,8 @@ Najpierw zaczęły krążyć o nim legendy, potem powstały piosenki. W pewnym m
 
 Zmieniło się to niedawno, kiedy potrzebowałem Borubara do gry. Portret przygotował Franek Wolf, którego [wystawę](https://www.facebook.com/events/946741655072498/) nadal można obejrzeć w Galerii Sztuki na Łazienkowskiej. I trafił w punkt. Na rysunku jest kawał chłopa w czerwieni, z brodą, podkręconym wąsem i piórem w berecie. Stoi na jednej nodze i trzyma nad głową wielką beczkę, jakby nic nie ważyła. Popatrzyłem i pomyślałem: no tak, to przecież on.
 
+<figure class="post-figure"><img src="/blog/borubar-portret-franek-wolf.jpg" alt="Portret Borubara autorstwa Franka Wolfa: tęgi brodacz w czerwonym stroju i berecie z piórem stoi na jednej nodze i trzyma nad głową wielką drewnianą beczkę" width="1000" height="1286" loading="lazy"><figcaption>Borubar na oryginalnym rysunku Franka Wolfa.</figcaption></figure>
+
 Skoro miał już twarz, szkoda było na tym poprzestać. Po kilku obróbkach portret trafił do PixelWright, czyli narzędzia do pixel artu, w którym można rysować samemu albo podłączyć do pracy AI. Ja robiłem to razem z Claude’em. Beczka po drodze zniknęła, za to w ręku pojawił się kufel z solidną pianą, więc charakter postaci nie ucierpiał. Tak powstał mały, animowany Borubar, wyglądający jak wyjęty ze starej gry.
 
 I tu zrobiło się zabawnie, bo spodobał się nie tylko nam. Twórcy PixelWright wyróżnili go na swojej stronie, w części z pracami użytkowników. Można go zobaczyć [w galerii](https://pixelwright.app/gallery/#artists), z podpisem „By Kyoshi84, drawn with Claude”. Gość z larpowych żartów wylądował na wystawie. Franek ma swoją na Łazienkowskiej, a Borubar w internecie.
